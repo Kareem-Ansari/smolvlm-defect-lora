@@ -1,0 +1,38 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "adapter": null,
+  "images": 270,
+  "questions": 810,
+  "accuracy": {
+    "type": 0.185,
+    "count": 0.13,
+    "where": 0.148,
+    "overall": 0.154
+  },
+  "majority_baseline": {
+    "type": 0.133,
+    "count": 0.419,
+    "where": 0.385
+  },
+  "confusion_type": {
+    "crazing": {
+      "crazing": 50
+    },
+    "inclusion": {
+      "crazing": 46
+    },
+    "patches": {
+      "crazing": 39
+    },
+    "pitted surface": {
+      "crazing": 41
+    },
+    "rolled-in scale": {
+      "crazing": 36
+    },
+    "scratches": {
+      "crazing": 58
+    }
+  },
+  "minutes": 2.6
+}

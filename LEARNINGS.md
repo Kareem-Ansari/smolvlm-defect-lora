@@ -1,0 +1,4 @@
+# Learnings
+
+## Dec 14
+- 

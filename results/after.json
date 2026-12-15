@@ -1,0 +1,43 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "adapter": "out/smolvlm-neu-lora",
+  "images": 270,
+  "questions": 810,
+  "accuracy": {
+    "type": 0.97,
+    "count": 0.496,
+    "where": 0.27,
+    "overall": 0.579
+  },
+  "majority_baseline": {
+    "type": 0.133,
+    "count": 0.419,
+    "where": 0.385
+  },
+  "confusion_type": {
+    "crazing": {
+      "crazing": 48,
+      "patches": 2
+    },
+    "inclusion": {
+      "inclusion": 45,
+      "pitted surface": 1
+    },
+    "patches": {
+      "patches": 39
+    },
+    "pitted surface": {
+      "inclusion": 3,
+      "pitted surface": 38
+    },
+    "rolled-in scale": {
+      "rolled-in scale": 36
+    },
+    "scratches": {
+      "scratches": 56,
+      "patches": 1,
+      "pitted surface": 1
+    }
+  },
+  "minutes": 2.3
+}
